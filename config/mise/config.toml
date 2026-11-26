@@ -1,0 +1,9 @@
+[tools]
+bun = "system"
+go = "system"
+helm = "system"
+node = "lts"
+pnpm = "system"
+rust = "system"
+terraform = "system"
+terraform-docs = "system"

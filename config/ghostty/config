@@ -1,0 +1,17 @@
+background-opacity = 0.85
+bold-color = bright
+cursor-style = bar
+cursor-style-blink = false
+font-family = "Inconsolata LGC Nerd Font"
+font-family = Apple Color Emoji # Fallback for emoji
+font-size = 16
+#theme = GitHub Dark Default
+theme = iTerm2 Default
+
+unfocused-split-opacity = 0.9
+unfocused-split-fill = FFFFFF
+
+copy-on-select = clipboard
+right-click-action = paste
+
+keybind = ctrl+shift+t=new_split:right

@@ -288,6 +288,7 @@ alias po=poetry
 alias path="echo \$PATH | tr ':' '\n'"
 alias pti=ptipython
 alias pvm=pyenv
+alias python=python3
 alias r='clear && rake'
 alias redis='redis-server $BREW_PREFIX/etc/redis.conf'
 alias shfix='shfmt -i 2 -ci -bn -w .'

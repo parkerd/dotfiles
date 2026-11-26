@@ -5,11 +5,31 @@ set -e
 # OSX
 defaults write com.apple.notificationcenterui bannerTime -int 5
 defaults write NSGlobalDomain ApplePressAndHoldEnabled -bool false
+defaults write -g InitialKeyRepeat -int 15
+defaults write -g KeyRepeat -int 5
+
+# Dock
+defaults write com.apple.dock autohide -bool true
+defaults write com.apple.dock mineffect -string scale
+defaults write com.apple.dock mru-spaces -bool false
+defaults write com.apple.dock show-recents -bool false
+defaults write com.apple.dock tilesize -int 56
+killall Dock
+
+# Alfred
+cat > "~/Library/Application Support/Alfred/Alfred.alfredpreferences/preferences/appearance/options/prefs.plist" <<EOF
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>hidehat</key>
+	<true/>
+	<key>hidemenu</key>
+	<true/>
+</dict>
+</plist>
+EOF
 
 # iTerm2
 defaults write com.googlecode.iterm2 LoadPrefsFromCustomFolder -bool true
 defaults write com.googlecode.iterm2 PrefsCustomFolder -string "~/projects/dotfiles/iterm"
-
-if [[ ! -f /usr/local/bin/python ]]; then
-  ln -s /usr/local/bin/python3 /usr/local/bin/python
-fi

@@ -11,8 +11,10 @@ $git_metrics\
 $git_state\
 $terraform\
 $helm\
-$nodejs\
 $python\
+$elixir\
+$nodejs\
+$bun\
 $cmd_duration\
 $status\
 $line_break\
@@ -23,6 +25,11 @@ $username$hostname$directory$character"""
 format = '[aws:](bold white) [$profile (\($region\))]($style) [|](bold white) '
 style = "bold red"
 
+[bun]
+disabled = false
+format = '[| bun:](bold white) [$version ]($style)'
+style = "bold red"
+
 [character]
 success_symbol = '[❯❯](bold green)'
 error_symbol = '[❯❯](bold red)'
@@ -31,6 +38,11 @@ error_symbol = '[❯❯](bold red)'
 min_time = 0
 format = '[|](bold white) [$duration]($style) '
 style = "bold green"
+
+[elixir]
+format = '[| elixir:](bold white) [$version-otp-$otp_version ]($style)'
+detect_extensions = ['ex', 'exs']
+style = "bold red"
 
 [directory]
 format = '[$path]($style)[$read_only]($read_only_style) '
