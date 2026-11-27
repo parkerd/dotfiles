@@ -13,6 +13,7 @@ $terraform\
 $helm\
 $python\
 $elixir\
+$erlang\
 $nodejs\
 $bun\
 $cmd_duration\
@@ -39,11 +40,6 @@ min_time = 0
 format = '[|](bold white) [$duration]($style) '
 style = "bold green"
 
-[elixir]
-format = '[| elixir:](bold white) [$version-otp-$otp_version ]($style)'
-detect_extensions = ['ex', 'exs']
-style = "bold red"
-
 [directory]
 format = '[$path]($style)[$read_only]($read_only_style) '
 read_only_style = "bold red"
@@ -53,6 +49,16 @@ style = "bold black"
 [docker_context]
 format = '[ | docker:](bold white) [$context]($style) '
 only_with_files = false
+style = "bold red"
+
+[elixir]
+format = '[| elixir:](bold white) [$version-otp-$otp_version ]($style)'
+detect_extensions = ['ex', 'exs']
+style = "bold red"
+
+[erlang]
+detect_files = ['mix.exs']
+format = '[| erlang:](bold white) [$version ]($style)'
 style = "bold red"
 
 [gcloud]

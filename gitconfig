@@ -32,6 +32,7 @@ lg = log --pretty=format:'%C(auto)%h%d - %an, %ar: %s' --reverse -10
 lgr = log --pretty=format:'%C(auto)%h%d - %an, %ar: %s' --graph -10
 lgg = !git log --pretty=format:'%C(auto)%h%d - %an, %ar: %s' --reverse | cat
 mg = merge
+mm = !git fetch origin main:main && git merge --no-edit main
 ms = merge --squash
 #open = !git co master && git sync && git co -b
 out = compare-remote out
@@ -50,7 +51,8 @@ undo = checkout --
 up = pull
 
 [push]
-default = upstream
+default = current
+autoSetupRemote = true
 
 [filter "media"]
 required = true
